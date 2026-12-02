@@ -1,0 +1,14 @@
+{
+ "left": {
+  "name": "訂單",
+  "key": "訂單編號",
+  "amount": "訂單金額"
+ },
+ "right": {
+  "name": "撥款",
+  "key": "訂單編號",
+  "amount": "撥款金額"
+ },
+ "tolerance": 1,
+ "fee_rate": 0.06
+}

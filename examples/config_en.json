@@ -1,0 +1,1 @@
+{"lang": "en", "currency": "USD", "tolerance": 0.01, "left": {"name": "Orders", "key": "order_id", "amount": "order_total", "currency": "currency"}, "right": {"name": "Payouts", "key": "reference", "amount": "net_amount", "currency": "currency", "fee": "fee"}}
